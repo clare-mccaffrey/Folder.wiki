@@ -1,15 +1,19 @@
-# Basic operating systems
+### Basic Operating Systems Overview
 
-A **utility** is a type of system software that lets users do their own maintenance tasks to help manage the computer, its devices, and its programs. The things they allow you to do are usually managing files, searching for files, viewing images, uninstalling programs, cleaning up disks, defragmenting disks, backing up files and disks, setting up screen savers, securing a computer from unauthorized access, protecting against viruses, removing spyware and adware, filtering Internet content, compressing files, playing media files, burning optical discs, and keeping your computer personal to you and your preferences. 
+An **operating system** (OS0 is software that facilitates the interaction between hardware and software applications, it also helps with interactions between a user and their computer. The OS also is responsible for file and disk management. Some OSs are open to change and improvement, sparking lots of community driven features, while others are more rigid and difficult to work with. 
 
-One type of utility is a **file manager** which displays your files and helps you organize them. You can copy, rename, move, sort, and create shortcuts for files in the file manager. You can also create folders to help sort them. Operating systems usually come with a default file manager.
-A **search utility** is a program that helps you locate files on your computer based on your search term which can be anything that has to do with the file, whether it’s a file name, the date it was created, or even just the size of the file. 
-An **image viewer** is a utility that lets people look at, copy, and print content from a graphics file. It also allows you to see a photo without having to open it in something like paint. 
-**Disk cleanup** utilities search for and remove unneeded files. 
-**Uninstallers** remove programs and everything associated with them from the hard disk along with their entries in the files system. 
-**Disk defragmenters** are utilities that see how files are laid out and see the unused space so that the OS can access data faster. They attempt to make the data as contiguous as possible. 
-**Back up** and **restore** utilities are to copy, or back up, selected files or an entire hard disk to another storage system so that if your current storage system fails your data won’t be lost. The system receiving the copies of your files tends to require less space than your current storage system since it compresses the files before storing them. But this means in order to access those files you will need to revert them back to their original state. 
-**Screensavers** are utilities that just allow you to display a moving image or blank screen if no keyboard or mouse activity occurs. They also typically require a password now in order to access the computer behind the screen saver, making them good for security. 
-A **personal firewall** is a utility that detects and protects a personal computer from 
-Intrusions by monitoring all transmissions to and from a computer.
+An OS can either be a **graphical user interface** (GUI) or a **command-based interface**, or it can contain both (which is the most common). 
 
+Windows explorer and file explorer are used to manage files and folders. A **file** is an electronic container that holds computer code or data. A **folder** holds files or other folders. 
+
+From a **command prompt**, you can enter commands that are specific to the operating system. Some actions in the command prompt must be run as an administrator of the machine. 
+
+### Managing Windows Files and Folders
+
+Technicians need to be able to **create, delete, or move** files quickly without error, so it’s important to keep track of where everything is and where they want it to go. 
+
+Each **drive** in a computer is represented by a drive letter followed by a colon, the first partition of the first hard drive being C: The optical drive, flash drive, and any external drives are represented in the same way. Disks and drives hold files. A file is kept on some type of media, such as a flash drive, a hard drive, a tape, or an optical disc. Each file and folder are given a name, but some characters cannot be used ( / “ \ | ? : and *) and an extension. An **extension** is added to the filename, it can be two or more characters, and it tells the computer what it should launch the file as. The extension is often automatically added but can be manually added and forced into that file type. When Windows recognizes an extension, the operating system associates the extension with a particular application.
+
+**Folders** are used to organize files, in older systems they’re called directories which is a term occasionally used today. A folder within a folder is called a subfolder or subdirectory. These files and folders are sorted into libraries. Libraries can be documents, music, pictures, and videos. Applications will automatically save files in one of these libraries. You can also create new libraries if needed. 
+
+Files are **documented** in a way that lets you trace the entire pathway of their storage. The first part is the drive letter where the document is stored, it then states the users folder that it’s in, then it states the folder it’s in, and the name of the document is always at the end of the path.
