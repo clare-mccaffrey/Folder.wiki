@@ -17,3 +17,21 @@ Each **drive** in a computer is represented by a drive letter followed by a colo
 **Folders** are used to organize files, in older systems they’re called directories which is a term occasionally used today. A folder within a folder is called a subfolder or subdirectory. These files and folders are sorted into libraries. Libraries can be documents, music, pictures, and videos. Applications will automatically save files in one of these libraries. You can also create new libraries if needed. 
 
 Files are **documented** in a way that lets you trace the entire pathway of their storage. The first part is the drive letter where the document is stored, it then states the users folder that it’s in, then it states the folder it’s in, and the name of the document is always at the end of the path.
+
+
+
+### Introduction to Windows Control Panels
+
+**Control Panels** (also known as Control Panel applets) configure all aspects of Windows. The control panel can either be shown in icons or categories. The major categories of the control panel are system and security, network and internet, hardware and sound, programs, user accounts/user accounts and family safety, appearance and personalization, clock language and region, and ease of access.
+
+### Editing the Windows Registry
+
+You can’t edit everything you need to in just the control panel, that’s where the **Windows registry** comes in. Depending on your version of Windows there should be one or two registry editors available from a command prompt: regedit and regedt32. Before making changes to the registry, you should make a backup of it in case the changes don’t work and they need to be reversed. The registry is divided into 32- and 64-bit keys. The 32-bit keys are kept in a subfolder called Wow6432Node which is located in the software folder. 
+
+### Backing up Data
+
+Many people store their data in a remote location. This is commonly known as cloud storage, allowing users to back up the entire system and files/folders without needing another physical storage device. **Storage spaces** are another solution for backing up data which is less convenient but makes it more personal (no one else is responsible for your data but you). 
+
+### Recovering the Windows OS
+
+When a computer starts performing badly and the operating system tools do not seem to help, you may need to repair, replace, or uninstall/reinstall the operating system. This poor performance could have to do with a virus on the computer, a problem with the software, or just anything that damaged the hardware. How you recover an OS depends on what happened and what kind of environment the computer is in. Some ways you could do it are, create a Windows system image, use optical discs, a hard drive separate from the one on your computer, network location, the Windows System Image Recovery, a recovery disc, a recovery partition,  imaging software, backup/restore software provided by an external hard drive, or the original operating system discs or image.
