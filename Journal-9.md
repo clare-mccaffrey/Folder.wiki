@@ -29,4 +29,10 @@ audio, and watch video files. They can also organize and even change the file fo
 
 ### Networking Overview
 
-A network is two or more devices that communicate with one another and share resources. 
+A network is two or more devices that communicate with one another and share resources. A network allows computer users to share files, send emails, access the internet, share a printer, modem, or scanner, and access applications and files. There are 6 major categories of networks. Personal area network (PAN) for personal devices, local area network (LAN) for a group of devices in one area, Metropolitan area network (MAN) for sites within the same city (connects multiple LANs), wide area network (WAN) for communication between LANs on a large geographical scale, wireless LAN (WLAN) has an access point that devices can connect to from a short range, and wireless WAN (WWAN) for connecting devices in a large geographical area using a mix of technologies. 
+
+### Network Topologies
+
+Network topology refers to the physical way the network is wired. The most common type of LAN is ethernet. It works by having each device connect to a central device, normally a hub or a switch.  The hub is not as capable as the switch. The switch looks at each data frame as it comes through. When a workstation sends data to a hub, it broadcasts the data to all ports except for the one that originally transmits the data, but this can cause collisions. To counter that you can use a switch. When a switch receives data, it looks up the destination MAC addressin the switch table and forwards the data out the port for which it is destined, eliminating possibility for collision. There are 6 main shapes networks will take. 
+
+Star topology, extended star topology, hierarchical topology, ring topology, bus topology, and mesh topology. In a star topology, each network device has a cable that connects between the device and the hub or switch. Since each device has its own cable, the failure of one cable/device will not affect the others. 
