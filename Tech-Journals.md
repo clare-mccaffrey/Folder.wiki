@@ -10,8 +10,6 @@ I used a website that sells computer parts to hypothetically build my own work s
 
 # Lab #7 (Accessibility Options)
 
-# Lab #7b (Creating Your Own Virtual Machine)
-
 # Lab #8a (Exploring Network Tools)
 
 # Lab #8b (TCPView and Whois)
