@@ -13,5 +13,6 @@ I used different tools in the Windows system. There was nothing specifically int
 I used different tools in Windows that help make computers more accessible. Personally I didn't find any of the actions we performed to be something that would be useful to me in my life. I did run into an issue with changing the keyboard layout as the instructions to do it were for an outdated version of Windows. I was able to do it by just intuition on what to press in order to get there and I managed to figure it out. 
 
 # Lab #8a (Exploring Network Tools)
+I used the command prompt to find out information on the champlain.edu webserver and its location. Understanding tracert I think was important as it shows the exact pathway of a website, which could be useful in the future. I didn't have any issue with this lab. nslookup allows you to find the ip address of a website, and tracert tells you the pathway through the internet that is taken in order to get to champlain.edu. By typing ping followed by the ip address you are able to ping the server and see if you get any pings back which indicate activity on the site. 
 
 # Lab #8b (TCPView and Whois)
